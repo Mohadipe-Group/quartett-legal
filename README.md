@@ -11,12 +11,17 @@ Dieses Repository enthält die offiziellen, öffentlich zugänglichen rechtliche
 * ⚖️ **Impressum (§ 5 DDG):**  
   👉 **[https://mohadipe-group.github.io/quartett-legal/impressum.html](https://mohadipe-group.github.io/quartett-legal/impressum.html)**
 
+* 📜 **Nutzungsbedingungen (Terms of Service / EULA):**  
+  👉 **[https://mohadipe-group.github.io/quartett-legal/terms.html](https://mohadipe-group.github.io/quartett-legal/terms.html)**
+
 ---
 
 ## 📁 Repository-Struktur
 
 * `index.html` / `privacy.html`: Voll responsive HTML-Webseite der DSGVO-Datenschutzerklärung mit Dark/Light-Mode.
+* `terms.html`: Voll responsive HTML-Webseite der Nutzungsbedingungen (Terms of Service / EULA) für V1.0.
 * `impressum.html`: Gesetzliche Anbieterkennzeichnung gemäß § 5 DDG.
+* `nutzungsbedingungen.md`: Quellfassung der Nutzungsbedingungen im Markdown-Format.
 * `datenschutzerklaerung.md`: Quellfassung der Datenschutzerklärung im Markdown-Format.
 * `impressum.md`: Quellfassung des Impressums im Markdown-Format.
 * `.nojekyll`: Verhindert die Jekyll-Verarbeitung auf GitHub Pages.

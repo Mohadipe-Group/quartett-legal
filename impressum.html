@@ -82,6 +82,7 @@
     .nav-tabs {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 24px;
     }
@@ -155,6 +156,14 @@
       font-size: 0.85rem;
       margin-top: 40px;
     }
+
+    footer a {
+      color: var(--text-muted);
+    }
+
+    footer a:hover {
+      color: var(--primary);
+    }
   </style>
 </head>
 <body>
@@ -168,6 +177,7 @@
 
     <div class="nav-tabs">
       <a href="index.html" class="tab-btn">Datenschutzerklärung</a>
+      <a href="terms.html" class="tab-btn">Nutzungsbedingungen</a>
       <a href="impressum.html" class="tab-btn active">Impressum (§ 5 DDG)</a>
     </div>
 
@@ -210,6 +220,12 @@
     </main>
 
     <footer>
+      <p style="margin-bottom: 8px;">
+        <a href="index.html">Datenschutzerklärung</a> &bull;
+        <a href="terms.html">Nutzungsbedingungen</a> &bull;
+        <a href="impressum.html">Impressum</a> &bull;
+        <a href="account-deletion.html">Kontolöschung</a>
+      </p>
       &copy; 2026 Sven Schäfer &bull; Quartett Master &bull; Alle Rechte vorbehalten.
     </footer>
   </div>
